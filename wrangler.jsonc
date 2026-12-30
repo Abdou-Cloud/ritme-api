@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ritme-api",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  // Workers AI: geen API-sleutel nodig, de toegang loopt via deze binding.
+  "ai": { "binding": "AI" },
+  // Maximaal 10 AI-aanvragen per minuut per IP-adres.
+  "ratelimits": [
+    { "name": "LIMITER", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } }
+  ],
+  "vars": { "MODEL": "@cf/google/gemma-4-26b-a4b-it" }
+}

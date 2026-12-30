@@ -1,0 +1,11 @@
+{
+  // Lokaal testen zonder Cloudflare-account: het AI-model is vervangen door een vast antwoord.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ritme-api-mock",
+  "main": "test/mock-worker.js",
+  "compatibility_date": "2026-12-01",
+  "ratelimits": [
+    { "name": "LIMITER", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } }
+  ],
+  "vars": { "MODEL": "mock" }
+}

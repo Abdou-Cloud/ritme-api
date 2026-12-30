@@ -1,0 +1,17 @@
+{
+  "name": "ritme-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-API die een doel, een deadline en je vrije tijd omzet in een haalbaar plan.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev",
+    "dev:mock": "wrangler dev --config wrangler.mock.jsonc",
+    "deploy": "wrangler deploy",
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}
